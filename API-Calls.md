@@ -1,7 +1,7 @@
-#User
+##User
 
-1 createUser
-2 deleteUser
+1. createUser
+2. deleteUser
 3 editUser
     4 getUser
     5 getUsers
