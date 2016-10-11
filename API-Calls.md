@@ -5,7 +5,7 @@
 3. editUser
 4. getUser
 5. getUsers
-6. Login Verification
+6. Login Verification  
 > GET Input
 7. Get Current User Details
 8. Update Password and Name
