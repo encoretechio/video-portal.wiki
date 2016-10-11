@@ -6,7 +6,9 @@
 4. getUser
 5. getUsers
 6. Login Verification  
-> GET Input
+
+>GET
+>Input
 7. Get Current User Details
 8. Update Password and Name
 9. Get List of PlayLists for the current user
