@@ -18,27 +18,29 @@
 Refer: https://www.sitepoint.com/using-json-web-tokens-node-js/
 
 ####7. Get Current User Details
->GET
+>GET  
 In: token  
 Out:  
 * Valid Token: {name, username, **basic details of user, last watched video id, playlists}
 * Invalid Token: {'invalid token'}
 
 ####8. Update Password and Name
+>POST  
 In: { Username, Current_Password, New_Name, New_Password}  
 Out:  
-* Valid Token: {If current password match, update password and return response saying "success", else "invalid password"}  
+* Valid Token: {If current password match, update password and return response saying "success", else return "invalid password"}  
 * Invalid Token: 'invalid token'  
 ####9. Get List of PlayLists for the current user
 
-Playlist
-    get contact details of list of users who can answer comments
-    add users who can answer comments
-    remove users who can answer comments
+## මොනවද මේ
+####Playlist
+* get contact details of list of users who can answer comments
+* add users who can answer comments
+* remove users who can answer comments
 
-Role
-    createRole
-    deleteRole
-    getRoles
-    addPlaylists
-    removePlaylists
+####Role
+* createRole
+* deleteRole
+* getRoles
+* addPlaylists
+* removePlaylists
