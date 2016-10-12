@@ -2,7 +2,8 @@
 
 ####1. createUser
 >GET
->Input
+>Input  
+
 ####2. deleteUser
 ####3. editUser
 4. getUser
