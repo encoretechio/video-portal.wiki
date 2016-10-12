@@ -21,7 +21,7 @@ Refer: https://www.sitepoint.com/using-json-web-tokens-node-js/
 >GET  
 In: token  
 Out:  
-* Valid Token: {name, username, **basic details of user, last watched video id, playlists}
+* Valid Token: {name, username, last watched video id, playlists, videos in playlists, ~~time line~~ *don't worry about this now, }
 * Invalid Token: {'invalid token'}
 
 ####8. Update Password and Name
