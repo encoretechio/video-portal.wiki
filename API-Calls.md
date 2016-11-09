@@ -21,10 +21,17 @@ Refer: https://www.sitepoint.com/using-json-web-tokens-node-js/
 >GET  
 In: token  
 Out:  
+* Valid Token: Basic User details
+* Invalid Token: {'invalid token'}
+
+####8. Get Current User Details - In Details. Include Playlists
+>GET  
+In: token  
+Out:  
 * Valid Token: Reffer https://github.com/LetsBuildSomething/video-portal/blob/master/client/src/app/mock-data/user-data.json.js
 * Invalid Token: {'invalid token'}
 
-####8. Update Password and Name
+####9. Update Password and Name
 >POST  
 In: { Username, Current_Password, New_Name, New_Password}  
 Out:  
